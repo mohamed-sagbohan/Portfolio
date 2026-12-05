@@ -378,7 +378,7 @@
           <div class="ch">
             <span class="k">E-mail</span>
             <span class="v"><a href="mailto:sagbohanmohamed9@gmail.com">sagbohanmohamed9@gmail.com</a></span>
-            <button class="copy" type="button" data-copy="sagbohanmohamed9@gmail.com" aria-label="Copier l'adresse e-mail">Copier</button>
+            <button class="copy" type="button" data-copy="sagbohanmohamed9@gmail.com" aria-label="Copier l'adresse e-mail" aria-live="polite">Copier</button>
           </div>
           <div class="ch">
             <span class="k">WhatsApp</span>
@@ -495,13 +495,33 @@
       if (year) year.textContent = new Date().getFullYear();
 
       // — Copier l'e-mail
+      function legacyCopy(text) {
+        var area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.top = '-1000px';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(area);
+        return ok;
+      }
+
       document.querySelectorAll('.copy').forEach(function (btn) {
+        var label = btn.textContent;
         btn.addEventListener('click', async function () {
           var text = btn.dataset.copy || '';
-          var label = btn.textContent;
+          var ok = false;
           try {
             await navigator.clipboard.writeText(text);
+            ok = true;
           } catch (e) {
+            ok = legacyCopy(text);
+          }
+          if (!ok) {
             var v = btn.closest('.ch') && btn.closest('.ch').querySelector('.v');
             if (v) {
               var range = document.createRange();
@@ -509,11 +529,9 @@
               var sel = window.getSelection();
               sel.removeAllRanges();
               sel.addRange(range);
-            } else {
-              return;
             }
           }
-          btn.textContent = 'Copié';
+          btn.textContent = ok ? 'Copié' : 'Copie impossible';
           setTimeout(function () { btn.textContent = label; }, 1600);
         });
       });
