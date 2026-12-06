@@ -743,7 +743,8 @@ section[id], header[id] { scroll-margin-top: 96px; }
 /* =========================================================
    PROJETS
    ========================================================= */
-.projects { display: grid; gap: 18px; }
+.projects { display: grid; gap: 22px; }
+.projects + .projects { margin-top: 22px; }
 .projects.duo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .projects.trio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
@@ -925,7 +926,7 @@ section[id], header[id] { scroll-margin-top: 96px; }
 .proj.feature {
   display: grid;
   grid-template-columns: 1.25fr 1fr;
-  margin-bottom: 18px;
+  margin-bottom: 22px;
 }
 .proj.feature .shot {
   aspect-ratio: auto;
