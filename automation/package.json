@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-automation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node sync.mjs",
+    "sync:text": "node sync.mjs --no-shots"
+  },
+  "dependencies": {
+    "playwright": "1.62.1"
+  }
+}

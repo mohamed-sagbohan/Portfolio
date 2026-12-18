@@ -1,0 +1,70 @@
+[
+  {
+    "repo": "collab-students",
+    "title": "LearnIT",
+    "type": "Plateforme web",
+    "description": "Plateforme gratuite d'initiation à l'informatique : cours structurés, exercices interactifs, suivi de progression et tableau de bord personnalisé.",
+    "stack": ["React", "Tailwind CSS", "Supabase"],
+    "image": "learnit.jpg",
+    "alt": "Page d'accueil de la plateforme LearnIT"
+  },
+  {
+    "repo": "hima-shop",
+    "title": "Hima'Shop",
+    "type": "Boutique en ligne",
+    "description": "Boutique de mode en ligne : catalogue par catégories, panier, comptes clients, suivi des commandes et espace d'administration.",
+    "stack": ["React", "Vite", "Supabase", "Tailwind CSS"],
+    "url": "https://hima-shop.netlify.app",
+    "image": "hima-shop.jpg",
+    "alt": "Page d'accueil de la boutique en ligne Hima'Shop"
+  },
+  {
+    "repo": "SODIMAC",
+    "title": "SODIMAC",
+    "type": "Site vitrine",
+    "description": "Site vitrine d'un distributeur d'équipements industriels : catalogue interactif de 17 familles, recherche et demande de devis.",
+    "stack": ["HTML", "CSS", "JavaScript", "Netlify"],
+    "url": "https://sodimac.netlify.app",
+    "image": "sodimac.jpg",
+    "alt": "Page d'accueil du site SODIMAC"
+  },
+  {
+    "repo": "resto.github.io",
+    "title": "Le Petit Bistro",
+    "type": "Site restaurant",
+    "description": "Site vitrine d'un restaurant français : menu, galerie, histoire du chef et réservation de table en ligne.",
+    "stack": ["PHP", "MySQL", "JavaScript"],
+    "url": "https://mohamed-sagbohan.github.io/resto.github.io/",
+    "image": "le-petit-bistro.jpg",
+    "alt": "Page d'accueil du restaurant Le Petit Bistro"
+  },
+  {
+    "repo": "cardy-store",
+    "title": "Cardy Store",
+    "type": "Boutique en ligne",
+    "description": "Boutique de consoles, jeux, accessoires et cartes PSN à Cotonou : catalogue en ligne, commande sur WhatsApp et espace d'administration pour le vendeur.",
+    "stack": ["React", "Tailwind CSS", "Supabase", "GSAP"],
+    "url": "https://cardy-store-teal.vercel.app",
+    "image": "cardy-store.jpg",
+    "alt": "Page d'accueil de la boutique en ligne Cardy Store"
+  },
+  {
+    "repo": "cars_location",
+    "title": "Location de véhicules",
+    "type": "Plateforme web",
+    "description": "Plateforme complète de location de véhicules avec système de réservation, espace d'administration sécurisé et gestion des véhicules.",
+    "stack": ["PHP", "jQuery", "MySQL"],
+    "image": "location-vehicules.jpg",
+    "alt": "Page d'accueil de la plateforme de location de véhicules",
+    "note": "Démo publique hors ligne"
+  },
+  {
+    "title": "Gym Management System",
+    "study": true,
+    "cover": ["Gym", "Space"],
+    "coverNote": "Gestion de salle",
+    "description": "Système de gestion de gymnase avec gestion des membres, des cours et des réservations.",
+    "stack": ["PHP", "Tailwind", "Bootstrap", "JS"],
+    "note": "Démo non disponible"
+  }
+]
