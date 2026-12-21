@@ -1,1 +1,4 @@
 node_modules/
+
+# Documents personnels (attestations, etc.) : ne jamais publier
+*attestation*
